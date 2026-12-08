@@ -175,9 +175,9 @@ The website lives in [`site/`](site): plain HTML, CSS and JS with no build step,
 - [x] **Find one**: subject-aware definitions from textbooks, field references and encyclopedias
 - [x] **Suggested terms** in lecture PDFs: glossary matches, slide definitions and word-rarity scoring
 - [x] **Class sidebar**: one class's terms beside any page, with the ones on the page first
+- [x] **Chrome Web Store release**: [the only official download](https://chromewebstore.google.com/detail/margin/ooiemoiogihldimmcgpchccdcpplnkcf)
 - [ ] Lecture videos: catch terms in captions, with “explained at 34:12” timestamps
 - [ ] Suggested terms on course web pages, not just PDFs
-- [ ] Chrome Web Store release (the only official download)
 - [ ] Firefox and Edge
 
 Have an idea? [Open an issue](https://github.com/prayush27/margin/issues/new/choose).
